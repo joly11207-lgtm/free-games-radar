@@ -86,12 +86,34 @@
     "freeType": "limited"
   },
   {
+    "title": "MOUSE: P.I. For Hire - Story DLC",
+    "slug": "mouse_pi_for_hire_story_dlc",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/mouse_pi_for_hire_story_dlc",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "Outward 2",
     "slug": "outward_2",
     "platform": "GOG",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://www.gog.com/en/game/outward_2",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Eyes Of The ElderWood",
+    "slug": "eyes_of_the_elderwood",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/eyes_of_the_elderwood",
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
@@ -152,6 +174,17 @@
     "freeType": "limited"
   },
   {
+    "title": "Panzer Dragoon Zwei: Remake",
+    "slug": "panzer_dragoon_zwei_remake",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/panzer_dragoon_zwei_remake",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "Pry Into the Void",
     "slug": "pry_into_the_void",
     "platform": "GOG",
@@ -191,6 +224,17 @@
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://www.gog.com/en/game/emberville",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Sanitarium Enhanced",
+    "slug": "sanitarium_enhanced",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/sanitarium_enhanced",
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
@@ -279,50 +323,6 @@
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://www.gog.com/en/game/the_planet_crafter_magnetaris",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
-    "slug": "warhammer_40000_rogue_trader_processional_of_the_damned",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/warhammer_40000_rogue_trader_processional_of_the_damned",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "CitaDrill",
-    "slug": "citadrill",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/citadrill",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "CitaDrill Soundtrack",
-    "slug": "citadrill_soundtrack",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/citadrill_soundtrack",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Cronos: Lazarus",
-    "slug": "cronos_lazarus",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/cronos_lazarus",
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
