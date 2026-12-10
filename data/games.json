@@ -40,14 +40,6 @@
     "image": "https://cdn1.epicgames.com/spt-assets/e56a7411805046d3b5b7253a6e4e0faa/monument-valley-1gys5.jpg"
   },
   {
-    "title": "Strange Antiquities",
-    "platform": "Epic Games",
-    "originalPrice": "$17.99",
-    "endDate": "2026-12-10T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
-    "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
-  },
-  {
     "title": "TerraScape",
     "platform": "Epic Games",
     "originalPrice": "$16.99",
@@ -56,12 +48,31 @@
     "image": "https://cdn1.epicgames.com/spt-assets/a740a2eed807469f88b9dff17e7cd3a3/terrascape-j7p8d.png"
   },
   {
-    "title": "Mystery Game 1 - Holiday Sale 2026",
+    "title": "Mystery Game 2 - Holiday Sale 2026",
+    "platform": "Epic Games",
+    "originalPrice": "0",
+    "endDate": "2026-12-18T16:00:00.000Z",
+    "url": "https://store.epicgames.com/en-US/p/[]",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+  },
+  {
+    "title": "Skull and Bones Deluxe Edition",
     "platform": "Epic Games",
     "originalPrice": "0",
     "endDate": "2026-12-17T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/[]",
-    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+    "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+  },
+  {
+    "title": "MR. RECORDS",
+    "slug": "mr_records",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/mr_records",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
   },
   {
     "title": "Shadow of the Road",
@@ -262,6 +273,39 @@
     "freeType": "limited"
   },
   {
+    "title": "Saimin Gakuen: Intrusion Edition",
+    "slug": "saimin_gakuen_intrusion_edition",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/saimin_gakuen_intrusion_edition",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Saimin Gakuen: Intrusion Edition UNRATED",
+    "slug": "saimin_gakuen_intrusion_edition_unrated",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/saimin_gakuen_intrusion_edition_unrated",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "The Chained Destiny Bundle",
+    "slug": "the_chained_destiny_bundle",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/the_chained_destiny_bundle",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "HavenCraft",
     "slug": "havencraft",
     "platform": "GOG",
@@ -284,47 +328,243 @@
     "freeType": "limited"
   },
   {
-    "title": "HavenCraft Soundtrack",
-    "slug": "havencraft_soundtrack",
-    "platform": "GOG",
+    "title": "Helping Your Boyfriend",
+    "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://www.gog.com/en/game/havencraft_soundtrack",
+    "url": "https://zieelane.itch.io/helping-your-boyfriend",
     "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
+    "source": "itch.io Official",
+    "freeType": "permanent"
   },
   {
-    "title": "Rig'n'Roll: GOLD",
-    "slug": "rignroll_gold",
-    "platform": "GOG",
+    "title": "M.U.P.P.E.T",
+    "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://www.gog.com/en/game/rignroll_gold",
+    "url": "https://ajaxdoesshit.itch.io/muppet",
     "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
+    "source": "itch.io Official",
+    "freeType": "permanent"
   },
   {
-    "title": "Theatre of War: Rearmed",
-    "slug": "theatre_of_war_rearmed",
-    "platform": "GOG",
+    "title": "Long Gone",
+    "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://www.gog.com/en/game/theatre_of_war_rearmed",
+    "url": "https://danka-dobric.itch.io/long-gone",
     "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
+    "source": "itch.io Official",
+    "freeType": "permanent"
   },
   {
-    "title": "Always With You",
-    "slug": "always_with_you_meow_mystery",
-    "platform": "GOG",
+    "title": "No Right Answer-問答無門- [DEMO]",
+    "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://www.gog.com/en/game/always_with_you_meow_mystery",
+    "url": "https://drunk-mantis.itch.io/no-right-answer",
     "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "X-COM: UFO Defense 3D",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://kalelreturns89.itch.io/x-com-ufo-defense-3d",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "The Evertree Must Live",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://thefoxknocks.itch.io/the-evertree-must-live",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "NEVER LEAVE ( DEMO )",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://ajbstudio.itch.io/never-leave",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Doki Doki Literature Club!",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://teamsalvato.itch.io/ddlc",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "White Wolf Wedding",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://solarprotagonist.itch.io/white-wolf-wedding",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "AQUATICS ~ 🐟｡˚○",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://demonward.itch.io/aquatics",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "&quot;Voices Of The Void&quot; Alpha",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://mrdrnose.itch.io/votv",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "SKINATOR - Official Demo",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://glowtoxgames.itch.io/skinator",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Azure Flame",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://prikarin.itch.io/azure-flame",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Vanguard Monsters",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://jaysgame.itch.io/vanguard-monsters",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "14 Days With You [DEMO]",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://cutiesai.itch.io/14dayswithyou",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Lucidity [DEMO]",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://meganekun-e.itch.io/lucidity",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Undercard Physics Boxing",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://count10.itch.io/undercard",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "ERROR143",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://jennyvipham.itch.io/error143",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "A Date with Death",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://twoandahalfstudios.itch.io/a-date-with-death",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "The Freak Circus",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://garula.itch.io/the-freak-circus",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Online Obsession",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://sourmiiiilk.itch.io/online-obsession",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://redspringstudio.itch.io/touchstarved",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Christmas with Father Ben",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://olinkalex.itch.io/christmas-with-father-ben",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Love is Everywhere",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://xlyph.itch.io/love-is-everywhere",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
   }
 ]
