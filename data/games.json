@@ -214,6 +214,28 @@
     "freeType": "limited"
   },
   {
+    "title": "WARNO - Nemesis #9 - Havana Sunrise",
+    "slug": "warno_nemesis_9_havana_sunrise",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/warno_nemesis_9_havana_sunrise",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Alphadia F",
+    "slug": "alphadia_f",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/alphadia_f",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "Ledgerbound - Weftmas DLC",
     "slug": "ledgerbound_weftmas_dlc",
     "platform": "GOG",
@@ -253,28 +275,6 @@
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://www.gog.com/en/game/the_art_lore_of_ledgerbound",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Saimin Gakuen: Intrusion Edition",
-    "slug": "saimin_gakuen_intrusion_edition",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/saimin_gakuen_intrusion_edition",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Saimin Gakuen: Intrusion Edition UNRATED",
-    "slug": "saimin_gakuen_intrusion_edition_unrated",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/saimin_gakuen_intrusion_edition_unrated",
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
