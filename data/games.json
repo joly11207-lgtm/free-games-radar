@@ -1,19 +1,19 @@
 [
   {
-    "title": "Mystery Game 2 - Holiday Sale 2026",
+    "title": "My Time at Sandrock",
     "platform": "Epic Games",
     "originalPrice": "0",
     "endDate": "2026-12-18T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/[]",
-    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+    "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+    "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5"
   },
   {
-    "title": "Skull and Bones Deluxe Edition",
+    "title": "Mystery Game 3 - Holiday Sale 2026",
     "platform": "Epic Games",
     "originalPrice": "0",
-    "endDate": "2026-12-17T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
-    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9"
+    "endDate": "2026-12-19T16:00:00.000Z",
+    "url": "https://store.epicgames.com/en-US/p/[]",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
   },
   {
     "title": "MR. RECORDS",
@@ -203,12 +203,67 @@
     "freeType": "limited"
   },
   {
+    "title": "The Chronicles of Myrtana: Archolos — Hardcore Mode",
+    "slug": "the_chronicles_of_myrtana_archolos_hardcore_mode",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/the_chronicles_of_myrtana_archolos_hardcore_mode",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "BallisticNG - Neurodrome",
+    "slug": "ballisticng_neurodrome",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/ballisticng_neurodrome",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Dorfromantik - Medieval Biome Pack",
+    "slug": "dorfromantik_medieval_biome_pack",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/dorfromantik_medieval_biome_pack",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "KLETKA - GASTRONOM",
+    "slug": "kletka_gastronom",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/kletka_gastronom",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
     "slug": "sakura_no_uta_to_dance_over_the_cherry_blossoms",
     "platform": "GOG",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://www.gog.com/en/game/sakura_no_uta_to_dance_over_the_cherry_blossoms",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Sakura no Uta -To Dance Over the Cherry Blossoms- UNRATED",
+    "slug": "sakura_no_uta_to_dance_over_the_cherry_blossoms_unrated",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/sakura_no_uta_to_dance_over_the_cherry_blossoms_unrated",
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
@@ -223,300 +278,5 @@
     "image": "",
     "source": "GOG Official API",
     "freeType": "limited"
-  },
-  {
-    "title": "Depth of Extinction - Mutants Attack!",
-    "slug": "depth_of_extinction_mutants_attack",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/depth_of_extinction_mutants_attack",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "REANIMAL: Red Flags",
-    "slug": "reanimal_red_flags",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/reanimal_red_flags",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Sanitarium Enhanced",
-    "slug": "sanitarium_enhanced",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/sanitarium_enhanced",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Frostpunk 2: The Surge",
-    "slug": "frostpunk_2_the_surge",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/frostpunk_2_the_surge",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "WARNO - Nemesis #9 - Havana Sunrise",
-    "slug": "warno_nemesis_9_havana_sunrise",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/warno_nemesis_9_havana_sunrise",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "My Fiancé is a Fiend [DEMO]",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://akilargie.itch.io/my-fiance-is-a-fiend",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Minato",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://noshuio.itch.io/minato",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "12 Days of Madvent",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://hauntedps1.itch.io/madvent6",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Doki Doki Literature Club!",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://teamsalvato.itch.io/ddlc",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Helping Your Boyfriend",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://zieelane.itch.io/helping-your-boyfriend",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Larut",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://senjagames.itch.io/larut",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Poliklinika: Physician Simulator (Demo)",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://shishkin-blog.itch.io/poliklinika",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Hostage Heart",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://tenshistudios.itch.io/hostage-heart",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "of Tales and Deeds",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://defacci.itch.io/of-tales-and-deeds",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Aeterna Nativitatis Noctibus 【Snowman&#039;s Miracle】",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://noreemii.itch.io/snowman-s-miracle",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Von Neumann",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://veltes.itch.io/von-neumann",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://redspringstudio.itch.io/touchstarved",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Dating Killmulator",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://coolom-games.itch.io/datingkillmulator",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "14 Days With You [DEMO]",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://cutiesai.itch.io/14dayswithyou",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Insomnia",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Prisoners",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://j3nnn.itch.io/prisoners",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "ERROR143",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://jennyvipham.itch.io/error143",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Flemenco",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://kqylem.itch.io/flemenco",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "The Freak Circus",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://garula.itch.io/the-freak-circus",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "THE HIGH HOUSE",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://srpelo.itch.io/the-high-house",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "To Eat a God",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://soffis-mbm.itch.io/to-eat-a-god",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "&quot;Voices Of The Void&quot; Alpha",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://mrdrnose.itch.io/votv",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "A Date with Death",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://twoandahalfstudios.itch.io/a-date-with-death",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Hilda&#039;s Familiars",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://jamwitch.itch.io/hildas-familiars",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
   }
 ]
