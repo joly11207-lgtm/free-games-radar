@@ -1,19 +1,19 @@
 [
   {
-    "title": "Dungeon Clawler",
+    "title": "Mystery Game 9 - Holiday Sale 2026",
     "platform": "Epic Games",
     "originalPrice": "0",
-    "endDate": "2026-12-23T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
-    "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png"
+    "endDate": "2026-12-25T16:00:00.000Z",
+    "url": "https://store.epicgames.com/en-US/p/[]",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
   },
   {
-    "title": "Mystery Game 8 - Holiday Sale 2026",
+    "title": "Fortune Seller",
     "platform": "Epic Games",
     "originalPrice": "0",
     "endDate": "2026-12-24T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/[]",
-    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
+    "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+    "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg"
   },
   {
     "title": "MR. RECORDS",
@@ -214,6 +214,28 @@
     "freeType": "limited"
   },
   {
+    "title": "Echo Weaver - Artbook",
+    "slug": "echo_weaver_artbook",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/echo_weaver_artbook",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
+    "title": "Echo Weaver - Deluxe Edition",
+    "slug": "echo_weaver_deluxe_edition",
+    "platform": "GOG",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://www.gog.com/en/game/echo_weaver_deluxe_edition",
+    "image": "",
+    "source": "GOG Official API",
+    "freeType": "limited"
+  },
+  {
     "title": "The Chronicles of Myrtana: Archolos — Hardcore Mode",
     "slug": "the_chronicles_of_myrtana_archolos_hardcore_mode",
     "platform": "GOG",
@@ -258,28 +280,6 @@
     "freeType": "limited"
   },
   {
-    "title": "KLETKA - GASTRONOM",
-    "slug": "kletka_gastronom",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/kletka_gastronom",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
-    "title": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
-    "slug": "sakura_no_uta_to_dance_over_the_cherry_blossoms",
-    "platform": "GOG",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://www.gog.com/en/game/sakura_no_uta_to_dance_over_the_cherry_blossoms",
-    "image": "",
-    "source": "GOG Official API",
-    "freeType": "limited"
-  },
-  {
     "title": "The Amazing Digital Circus: Tribute Game",
     "platform": "itch.io",
     "originalPrice": "Free",
@@ -310,16 +310,6 @@
     "freeType": "permanent"
   },
   {
-    "title": "Killer Chat! Original Edition",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://rosesrot.itch.io/killer-chat",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
     "title": "FEED THE AI",
     "platform": "itch.io",
     "originalPrice": "Free",
@@ -330,21 +320,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "One Thousand Acts of Decency",
+    "title": "Killer Chat! Original Edition",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://domedev.itch.io/one-thousand-acts-of-decency",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Doki Doki Literature Club!",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://teamsalvato.itch.io/ddlc",
+    "url": "https://rosesrot.itch.io/killer-chat",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -360,81 +340,21 @@
     "freeType": "permanent"
   },
   {
-    "title": "While the Lights Are On",
+    "title": "Doki Doki Literature Club!",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://oniray.itch.io/while-the-lights-are-on",
+    "url": "https://teamsalvato.itch.io/ddlc",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
   },
   {
-    "title": "Amber Forest",
+    "title": "One Thousand Acts of Decency",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://auguste-eden.itch.io/amber-forest",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Skittering Pines",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://lunid.itch.io/skitteringpines",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Helping Your Boyfriend",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://zieelane.itch.io/helping-your-boyfriend",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "&quot;Voices Of The Void&quot; Alpha",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://mrdrnose.itch.io/votv",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "A Date with Death",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://twoandahalfstudios.itch.io/a-date-with-death",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "14 Days With You [DEMO]",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://cutiesai.itch.io/14dayswithyou",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Critical Condition",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://filgreen3.itch.io/critical-condition",
+    "url": "https://domedev.itch.io/one-thousand-acts-of-decency",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -450,21 +370,71 @@
     "freeType": "permanent"
   },
   {
-    "title": "Insomnia",
+    "title": "&quot;Voices Of The Void&quot; Alpha",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+    "url": "https://mrdrnose.itch.io/votv",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
   },
   {
-    "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
+    "title": "Helping Your Boyfriend",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://redspringstudio.itch.io/touchstarved",
+    "url": "https://zieelane.itch.io/helping-your-boyfriend",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "While the Lights Are On",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://oniray.itch.io/while-the-lights-are-on",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Critical Condition",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://filgreen3.itch.io/critical-condition",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "14 Days With You [DEMO]",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://cutiesai.itch.io/14dayswithyou",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Amber Forest",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://auguste-eden.itch.io/amber-forest",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "A Date with Death",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://twoandahalfstudios.itch.io/a-date-with-death",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -480,11 +450,51 @@
     "freeType": "permanent"
   },
   {
+    "title": "Insomnia",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Skittering Pines",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://lunid.itch.io/skitteringpines",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://redspringstudio.itch.io/touchstarved",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
     "title": "To Eat a God",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://soffis-mbm.itch.io/to-eat-a-god",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Friday Night Funkin&#039;",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://ninja-muffin24.itch.io/funkin",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -500,21 +510,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "Legendum - BIG UPDATE!",
+    "title": "Mushroom Oasis",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://vadeum.itch.io/legendum",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Friday Night Funkin&#039;",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://ninja-muffin24.itch.io/funkin",
+    "url": "https://deerspherestudios.itch.io/mushroom-oasis",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
