@@ -1,17 +1,17 @@
 [
   {
-    "title": "Alien: Isolation",
-    "platform": "Epic Games",
-    "originalPrice": "0",
-    "endDate": "2026-12-29T16:00:00.000Z",
-    "url": "https://store.epicgames.com/en-US/p/alien-isolation",
-    "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg"
-  },
-  {
-    "title": "Mystery Game 14 - Holiday Sale 2026",
+    "title": "The Survivalists",
     "platform": "Epic Games",
     "originalPrice": "0",
     "endDate": "2026-12-30T16:00:00.000Z",
+    "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc",
+    "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png"
+  },
+  {
+    "title": "Mystery Game 15 - Holiday Sale 2026",
+    "platform": "Epic Games",
+    "originalPrice": "0",
+    "endDate": "2026-12-31T16:00:00.000Z",
     "url": "https://store.epicgames.com/en-US/p/[]",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5"
   },
@@ -300,21 +300,31 @@
     "freeType": "permanent"
   },
   {
-    "title": "WORKING WITH THE NAUGHTY LIST",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://blackzork.itch.io/working-with-the-naughty-list",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
     "title": "Doki Doki Literature Club!",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://teamsalvato.itch.io/ddlc",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "The Freak Circus",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://garula.itch.io/the-freak-circus",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "WORKING WITH THE NAUGHTY LIST",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://blackzork.itch.io/working-with-the-naughty-list",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -330,11 +340,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "The Freak Circus",
+    "title": "Re:Curse",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://garula.itch.io/the-freak-circus",
+    "url": "https://elseth.itch.io/recurse",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -370,31 +380,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "Where The Demon Lurks",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://bokedaidu.itch.io/where-the-demon-lurks",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
     "title": "ERROR143",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://jennyvipham.itch.io/error143",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Big Bad Deers (Big Bad Dogs: A Christmas Special)",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://spar0w.itch.io/bigbaddeers",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -410,11 +400,41 @@
     "freeType": "permanent"
   },
   {
+    "title": "CreepyDates",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://hahadit.itch.io/creepydates",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
     "title": "Insomnia",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Friday Night Funkin&#039;",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://ninja-muffin24.itch.io/funkin",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Where The Demon Lurks",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://bokedaidu.itch.io/where-the-demon-lurks",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -430,51 +450,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "CreepyDates",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://hahadit.itch.io/creepydates",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
     "title": "TOUCHSTARVED: A Dark Romance Visual Novel",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
     "url": "https://redspringstudio.itch.io/touchstarved",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Early Shift",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://noisybear.itch.io/early-shift",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Online Obsession",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://sourmiiiilk.itch.io/online-obsession",
-    "image": "",
-    "source": "itch.io Official",
-    "freeType": "permanent"
-  },
-  {
-    "title": "Friday Night Funkin&#039;",
-    "platform": "itch.io",
-    "originalPrice": "Free",
-    "endDate": "",
-    "url": "https://ninja-muffin24.itch.io/funkin",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
@@ -500,6 +480,26 @@
     "freeType": "permanent"
   },
   {
+    "title": "Online Obsession",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://sourmiiiilk.itch.io/online-obsession",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
+    "title": "Big Bad Deers (Big Bad Dogs: A Christmas Special)",
+    "platform": "itch.io",
+    "originalPrice": "Free",
+    "endDate": "",
+    "url": "https://spar0w.itch.io/bigbaddeers",
+    "image": "",
+    "source": "itch.io Official",
+    "freeType": "permanent"
+  },
+  {
     "title": "To Eat a God",
     "platform": "itch.io",
     "originalPrice": "Free",
@@ -510,11 +510,11 @@
     "freeType": "permanent"
   },
   {
-    "title": "JACKKNIFE",
+    "title": "Lorax",
     "platform": "itch.io",
     "originalPrice": "Free",
     "endDate": "",
-    "url": "https://llonelly.itch.io/jackknife",
+    "url": "https://hundredrabbits.itch.io/lorax",
     "image": "",
     "source": "itch.io Official",
     "freeType": "permanent"
